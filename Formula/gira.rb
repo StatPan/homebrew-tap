@@ -1,26 +1,26 @@
 class Gira < Formula
   desc "Jira-style ticket workflow for GitHub issues and pull requests"
   homepage "https://github.com/StatPan/gira"
-  version "3.2.0"
+  version "4.0.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/StatPan/gira/releases/download/v3.2.0/gira_v3.2.0_darwin_arm64.tar.gz"
-      sha256 "2ff8ea637153af045fbe7e6d9177ce01225f92e11f44af61529c0beb7e8c78b5"
+      url "https://github.com/StatPan/gira/releases/download/v4.0.0/gira_v4.0.0_darwin_arm64.tar.gz"
+      sha256 "580e30f9234ecb08212e49e8dbc07d59eb8e96695c994ce8e1d6548cd7cb031b"
     else
-      url "https://github.com/StatPan/gira/releases/download/v3.2.0/gira_v3.2.0_darwin_amd64.tar.gz"
-      sha256 "d645ed9eda5ddb452d5bb38395ac62c7014128ad63538e4af52ecb20397976d4"
+      url "https://github.com/StatPan/gira/releases/download/v4.0.0/gira_v4.0.0_darwin_amd64.tar.gz"
+      sha256 "6f01743a55f0a40109f7c3f9e5bd1d68e91b72210f5829a3aa14c2899abca0ca"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/StatPan/gira/releases/download/v3.2.0/gira_v3.2.0_linux_arm64.tar.gz"
-      sha256 "fb77127d2d21d801e54b4967e8cb4ba5def5eb05b13498a8c231543046c610a4"
+      url "https://github.com/StatPan/gira/releases/download/v4.0.0/gira_v4.0.0_linux_arm64.tar.gz"
+      sha256 "976b692f0c176d11b2050e2ac458d06e19aaa99c433346bd3a8ce50ea27acc7c"
     else
-      url "https://github.com/StatPan/gira/releases/download/v3.2.0/gira_v3.2.0_linux_amd64.tar.gz"
-      sha256 "c7cb8fe713e9c97d76cca32ef10490bc9e17353c3871bbd3a8d62437eca88674"
+      url "https://github.com/StatPan/gira/releases/download/v4.0.0/gira_v4.0.0_linux_amd64.tar.gz"
+      sha256 "5ffa9b85e55e8aada63c1701c3afbc0e8140a1cb81a098c7611cf6ae22719889"
     end
   end
 
@@ -29,6 +29,6 @@ class Gira < Formula
   end
 
   test do
-    assert_match "v3.2.0", shell_output("#{bin}/gira version")
+    assert_match "v4.0.0", shell_output("#{bin}/gira version")
   end
 end
